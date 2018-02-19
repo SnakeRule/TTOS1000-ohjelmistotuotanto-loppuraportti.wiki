@@ -117,4 +117,4 @@ Tiimin jäsenien asenne ja motivaatio olivat korkealla. Konkreettinen toimeksian
 ### 4.3.4.	Tulos
 Ryhmä ja toimeksiantaja olivat molemmat toteutuneeseen työhön tyytyväisiä. 
 
-Ryhmä ehdottaa arvosanakseen numeroa 5
+Ryhmä ehdottaa arvosanakseen numeroa 5.
