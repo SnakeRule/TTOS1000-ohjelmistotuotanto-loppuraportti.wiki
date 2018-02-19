@@ -40,22 +40,22 @@ Dokumentista on jätetty pois vaitiolosopimuksesta johtuen yksityiskohtaiset tek
 ## 2.1.	Yhteenveto projektin toteumasta
 
 * Projektin toimeksiantajana toimi Digia ja asiakkaana vaitiolovelvollisuudesta johtuen anonyymi yritys. Tavoitteena oli toteuttaa asiakkaalle määritysten mukainen prototyyppi. Projektin toteutus pyrittiin tekemään työelämän toimintamallien mukaisesti käyttäen työkaluja ja toimintatapoja, jotka vastaavat oikeata työelämää.
-Lisäksi projektin edetessä toteutettiin sivuprojektina tutkimuksellinen prototyyppi/raportti AWS IoT -palvelusta. Tavoitteena oli tutkia AWS IoT toiminnallisuuksia Digian tulevia projekteja varten.
+Lisäksi projektin edetessä toteutettiin sivuprojektina tutkimuksellinen prototyyppi/raportti AWS IoT-palvelusta. Tavoitteena oli tutkia AWS IoT toiminnallisuuksia Digian tulevia projekteja varten.
 
 * Teimme tuotteesta toimivan prototyypin
 * Käytetyt komponentit:
-    * AWS EC2 -instansseja
+    * AWS EC2-instansseja
     * InfluxDB
     * Grafana
     * TestLink
     * Robot Framework
-    * AWS -IoT
+    * AWS-IoT
 
 * Projekti onnistui hienosti sekä toteuttajien että toimeksiantajan mielestä. Tavoitteisiin päästiin ja tehtiin myös hieman lisätöitä tuntien täyttämiseksi. Sekä alkuperäinen toimeksianto, että lisätyö tuottivat lisäarvoa toimeksiantajalle.
 
 ## 2.2.	 Suunnitelma vs. toteutuma
 
-* Projektin alkaessa ryhmän käsitys erosi lopullisista vaatimuksista. Vaatimusten selkiydyttyä edettiin suunnitelman mukaisesti ja päästiin tavoitteisiin. Työkalujen aiheuttamat ongelmat dokumentoitiin toimeksiantajalle tulevaisuutta varten. Alkuperäisiin tavoitteisiin päästiin n. 375h etuajassa, jonka vuoksi toimeksiantaja tarjosi tiimille lisätyön. Projektin aikataulullisista muutoksista johtuen AWS IoT -lisätyö ei tullut suunnitelmien mukaisesti kokonaan valmiiksi.
+* Projektin alkaessa ryhmän käsitys erosi lopullisista vaatimuksista. Vaatimusten selkiydyttyä edettiin suunnitelman mukaisesti ja päästiin tavoitteisiin. Työkalujen aiheuttamat ongelmat dokumentoitiin toimeksiantajalle tulevaisuutta varten. Alkuperäisiin tavoitteisiin päästiin n. 375h etuajassa, jonka vuoksi toimeksiantaja tarjosi tiimille lisätyön. Projektin aikataulullisista muutoksista johtuen AWS IoT-lisätyö ei tullut suunnitelmien mukaisesti kokonaan valmiiksi.
 
 
 # 3.	ONGELMAT JA NIIDEN RATKAISUT
@@ -86,7 +86,7 @@ Lisäksi projektin edetessä toteutettiin sivuprojektina tutkimuksellinen protot
 
 * **AWS** on laaja pilvi-infrastruktuuri, joka tarjoaa suuren määrän palveluita käyttäjälleen. Tarkoitus ei ole ymmärtää kaikkia AWS -toimintoja, vaan valikoida tarvittavat palvelut, ja aktivoida ne projektissa.
 
-* **Robot Framework** on erinomainen automaatiotestaustyökalu, jonka selenium2 -kirjasto tarjoaa laajan valikoiman toimintoja testaukseen.
+* **Robot Framework** on erinomainen automaatiotestaustyökalu, jonka selenium2-kirjasto tarjoaa laajan valikoiman toimintoja testaukseen.
 
 ## 4.2.	Kehitettävää kurssin järjestelyille
 
@@ -110,23 +110,20 @@ Lisäksi projektin edetessä toteutettiin sivuprojektina tutkimuksellinen protot
 ### 4.3.1.	Ryhmätyö
 Ryhmän keskeinen dynamiikka toimi projektin aikana hyvin. Tekeminen oli yhdessä suunnitelmallisesti toteutettua ja apua sai aina tarvittaessa.
 
+Ryhmätyön arvosanaksi ryhmä ehdottaa 5.
+
 
 ### 4.3.2.	Vuorovaikutus
 Vuorovaikutus toimi hyvin laajalti sen ansiosta, että työt tehtiin saman pöydän ääressä suunnitellun aikataulun mukaisesti. Tällöin tiimi oli aina paikalla ratkaisemassa ongelmia. Kynnys avun pyytämiseen toimeksiantajan asiantuntijoilta oli matala.
 
+Vuorovaikutuksen arvosanaksi ryhmä ehdottaa 5.
 
 ### 4.3.3.	Asenne
 Tiimin jäsenien asenne ja motivaatio olivat korkealla. Konkreettinen toimeksianto, joka tuottaa aitoa lisäarvoa motivoi ryhmän jäseniä tekemään laadukasta työtä aikataulussa.
 
+Asenteen arvosanaksi ryhmä ehdottaa 5.
+
 ### 4.3.4.	Tulos
 Ryhmä ja toimeksiantaja olivat molemmat toteutuneeseen työhön tyytyväisiä. 
 
-### 4.3.5.	Arvosanaehdotukset osa-alueittain
-* Oma-aloitteisuus 5
-* Suunnittelu      5
-* Toteutus         5
-* Asenne           5
-* Ryhmätyöskentely 5
-* Vuorovaikutus    5
-
-* Kokonaisarvosana 5
+Loppuarvosanaksi tuloksen sekä muiden osa-alueiden perusteella ryhmä ehdottaa 5.
