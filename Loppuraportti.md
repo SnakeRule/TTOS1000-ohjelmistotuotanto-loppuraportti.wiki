@@ -115,4 +115,6 @@ Vuorovaikutus toimi hyvin laajalti sen ansiosta, että työt tehtiin saman pöyd
 Tiimin jäsenien asenne ja motivaatio olivat korkealla. Konkreettinen toimeksianto, joka tuottaa aitoa lisäarvoa motivoi ryhmän jäseniä tekemään laadukasta työtä aikataulussa.
 
 ### 4.3.4.	Tulos
-Ryhmä ja toimeksiantaja olivat molemmat toteutuneeseen työhön tyytyväisiä.
+Ryhmä ja toimeksiantaja olivat molemmat toteutuneeseen työhön tyytyväisiä. 
+
+Ryhmä ehdottaa arvosanakseen numeroa 5
