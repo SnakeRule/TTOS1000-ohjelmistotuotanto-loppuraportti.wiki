@@ -98,7 +98,6 @@ Lisäksi projektin edetessä toteutettiin sivuprojektina tutkimuksellinen protot
 
 * Toimeksiantajien tulisi tarjota tilat, työkalut sekä asiantuntijoiden tukea
 * Mahdollisimman selkeät toimeksiantojen kuvaukset ja vaatimukset
-
 * Digia toimi esimerkillisesti toimeksiantajana ja täytti tiimin odotukset
 
 
