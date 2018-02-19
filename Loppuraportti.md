@@ -84,18 +84,36 @@ Lisäksi projektin edetessä toteutettiin sivuprojektina tutkimuksellinen protot
 
 * **Robot Framework** on erinomainen automaatiotestaustyökalu, jonka selenium2 -kirjasto tarjoaa laajan valikoiman toimintoja testaukseen.
 
-## 4.2.	Itsearviointi
+## 4.2.	Kehitettävää kurssin järjestelyille
 
-### 4.2.1.	Ryhmätyö
+### 4.2.1.	Järjestelyt koulun puolesta
+
+* Yhteistä koemateriaalia tulisi vähintänkiin kuratoida tiedon oikeelisuuden varmistamiseksi
+* Yritysvierailijat tuntuivat irrallisilta kurssin sisältöön nähden
+* Kurssin ohjeet esitettävä selkeämmin. GitHub-wiki on epäselvä
+* Aikaisempi puuttuminen ryhmien vajaisiin tuntikertymiin
+* Tilajärjestelyjen parantaminen, mahdollisesti lisää yritysten tarjoamia työskentelytiloja
+
+### 4.2.2.	Järjestelyt toimeksiantajan puolesta
+
+* Toimeksiantajien tulisi tarjota tilat, työkalut sekä asiantuntijoiden tukea
+* Mahdollisimman selkeät toimeksiantojen kuvaukset ja vaatimukset
+
+* Digia toimi esimerkillisesti toimeksiantajana ja täytti tiimin odotukset
+
+
+## 4.3.	Itsearviointi
+
+### 4.3.1.	Ryhmätyö
 Ryhmän keskeinen dynamiikka toimi projektin aikana hyvin. Tekeminen oli yhdessä suunnitelmallisesti toteutettua ja apua sai aina tarvittaessa.
 
 
-### 4.2.2.	Vuorovaikutus
+### 4.3.2.	Vuorovaikutus
 Vuorovaikutus toimi hyvin laajalti sen ansiosta, että työt tehtiin saman pöydän ääressä suunnitellun aikataulun mukaisesti. Tällöin tiimi oli aina paikalla ratkaisemassa ongelmia. Kynnys avun pyytämiseen toimeksiantajan asiantuntijoilta oli matala.
 
 
-### 4.2.3.	Asenne
+### 4.3.3.	Asenne
 Tiimin jäsenien asenne ja motivaatio olivat korkealla. Konkreettinen toimeksianto, joka tuottaa aitoa lisäarvoa motivoi ryhmän jäseniä tekemään laadukasta työtä aikataulussa.
 
-### 4.2.4.	Tulos
+### 4.3.4.	Tulos
 Ryhmä ja toimeksiantaja olivat molemmat toteutuneeseen työhön tyytyväisiä.
