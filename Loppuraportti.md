@@ -124,3 +124,5 @@ Ryhmä ja toimeksiantaja olivat molemmat toteutuneeseen työhön tyytyväisiä.
 * Asenne           5
 * Ryhmätyöskentely 5
 * Vuorovaikutus    5
+
+* Kokonaisarvosana 5
