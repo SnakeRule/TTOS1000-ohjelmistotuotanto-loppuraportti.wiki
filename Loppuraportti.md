@@ -28,6 +28,10 @@ Dokumentista on jätetty pois vaitiolosopimuksesta johtuen yksityiskohtaiset tek
    * Email: marko.rintamaki@jamk.fi
 * Jarno Teivas
    * Email: jarno.teivas@digia.com
+* Pasi Lantiainen
+   * Email: pasi.lantiainen@digia.com
+* Timo Relander
+   * Email: timo.relander@digia.com
 
 
 
